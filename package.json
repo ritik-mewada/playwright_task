@@ -1,0 +1,24 @@
+{
+  "name": "playtest-auth-suite",
+  "version": "1.0.0",
+  "description": "Playwright Authentication and Authorization Test Suite for DummyJSON",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:api": "playwright test --project=api",
+    "test:saucedemo": "playwright test --project=saucedemo",
+    "test:conduit": "playwright test --project=conduit",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:slow": "SLOW_MO=1000 playwright test --headed",
+    "test:report": "playwright show-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}
